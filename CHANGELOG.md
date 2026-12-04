@@ -1,3 +1,19 @@
+# [3.0.0](https://github.com/CoCreateJS/ferretdb/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([39419e2](https://github.com/CoCreateJS/ferretdb/commit/39419e25af4916fa95813bad02f607671152c3b4))
+
+
+### Bug Fixes
+
+* standardize execute database payloads ([aeb6338](https://github.com/CoCreateJS/ferretdb/commit/aeb63384629a237c810c222a97353eb50679d895))
+* update server dependencies and database behavior ([882dbbf](https://github.com/CoCreateJS/ferretdb/commit/882dbbf875c026a2d33b72394481bde77c08bf23))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/ferretdb/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
