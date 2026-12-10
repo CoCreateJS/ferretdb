@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/ferretdb/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([0653f50](https://github.com/CoCreateJS/ferretdb/commit/0653f50db2445a147f4b2cc93b2842cf42149289))
+
 # [3.0.0](https://github.com/CoCreateJS/ferretdb/compare/v2.0.2...v3.0.0) (2026-12-04)
 
 
